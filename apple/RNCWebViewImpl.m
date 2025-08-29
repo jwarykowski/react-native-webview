@@ -1812,6 +1812,7 @@ didFinishNavigation:(WKNavigation *)navigation
           if (completion) {
             completion();
           }
+          dispatch_release(group);
         });
       });
       return;
